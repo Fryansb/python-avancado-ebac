@@ -1,6 +1,8 @@
 # Python Concurrency
 Python Concurrency For Reference
 
+**Desenvolvido por:** Ryan de Souza Barbosa Vasconcelos
+
 ### Getting Started
 The goal of this repository is to show what python offers to handle concurrency and multi-processing.
 
